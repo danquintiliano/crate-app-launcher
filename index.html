@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crate · Dig through my little apps</title>
+<meta name="description" content="An app library as a record crate: flip through the sleeves, pull one out, read the liner notes.">
+<meta name="theme-color" content="#0d0b0a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="sign">
+  <h1><span class="neon">CRATE</span></h1>
+  <p>dig through my little apps · twelve invented records for the demo</p>
+</header>
+
+<main class="shop">
+  <div class="dividers" role="group" aria-label="Jump to a section">
+    <button data-c="tools">Tools</button><button data-c="home">Home</button><button data-c="play">Play</button>
+  </div>
+  <section class="crate-wrap" aria-label="Record crate" aria-roledescription="carousel">
+    <button class="nav prev" id="prev" aria-label="Previous record">‹</button>
+    <div class="crate" id="crate" tabindex="0" aria-label="Use left and right arrows to flip, Enter to pull a record out"></div>
+    <button class="nav next" id="next" aria-label="Next record">›</button>
+    <div class="box" aria-hidden="true"><span>CRATE · VOL. 1</span></div>
+  </section>
+  <p class="now" id="now" aria-live="polite"></p>
+  <div class="dig">
+    <label for="find">Find a record</label>
+    <input id="find" type="search" placeholder="name or tag" autocomplete="off">
+    <span id="find-msg" aria-live="polite"></span>
+  </div>
+</main>
+
+<section id="notes" class="notes" role="dialog" aria-modal="true" aria-labelledby="n-name" hidden>
+  <div class="notes-in">
+    <div class="pulled">
+      <div class="disc" id="disc" aria-hidden="true"><i id="label"></i></div>
+      <div class="sleeve big" id="n-sleeve" aria-hidden="true"></div>
+    </div>
+    <div class="liner">
+      <button class="close" id="n-close" aria-label="Put it back">✕ put it back</button>
+      <p class="cat" id="n-cat"></p>
+      <h2 id="n-name"></h2>
+      <p id="n-line" class="line"></p>
+      <ol class="tracks" id="n-tracks"></ol>
+      <button class="play" id="n-play">▶ Play</button>
+      <p class="msg" id="n-msg" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+<footer class="foot">Crate · portfolio demo · invented apps · nothing leaves your browser</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
