@@ -2,6 +2,7 @@
 :root{--cond:"Impact","Haettenschweiler","Arial Narrow Bold","Oswald","Franklin Gothic Medium",sans-serif;--type:"American Typewriter","Courier New",Courier,monospace;
   --bg:#0d0b0a;--fg:#f3ece0;--mute:#9a8f80;--wood:#6b4426;--wood2:#4a2d17;--neon:#ff5a36}
 *{box-sizing:border-box}
+html{overflow-x:clip}
 body{margin:0;background:radial-gradient(ellipse 60% 40% at 50% 0,rgba(255,170,90,.13),transparent 70%),repeating-linear-gradient(0deg,#0f0d0c 0 3px,#0c0a09 3px 6px);color:var(--fg);font-family:var(--type);min-height:100vh;overflow-x:hidden}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px dashed #ffd23f;outline-offset:4px}
